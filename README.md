@@ -1,3 +1,4 @@
+<img width="1150" height="768" alt="simpleds" src="https://github.com/user-attachments/assets/62a7c914-41b7-48ca-bcc6-85a57cd1fe2f" />
 
 # Simple DS
 
