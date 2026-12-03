@@ -30,7 +30,22 @@ Open [Releases](../../releases/latest) and download `Simple-DS-Windows&Remotepla
 | F10 | Exit Simple DS |
 | Mouse sensitivity slider | Adjust how quickly mouse movement turns the virtual right stick |
 
-F8 and F10 are reserved shortcuts.
+## Default Controls
+
+| Keyboard or mouse input | Controller input |
+| --- | --- |
+| W / A / S / D | Left stick (up / left / down / right) |
+| Mouse movement | Right stick |
+| Left mouse button | R2 |
+| Right mouse button | L2 |
+| Space | Cross (×) |
+| R | Square (□) |
+| C or Ctrl | Circle (○) |
+| Shift | L3 (left stick click) |
+| Tab | Options |
+
+Triangle (△), L1, R1, R3 (right stick click), Share, and all four D-pad directions start unassigned. Click a button on the controller diagram or a row in the mapping list to assign an input.
+
 
 ## Credits and terms
 
