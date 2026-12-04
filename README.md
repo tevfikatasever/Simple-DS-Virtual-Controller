@@ -1,4 +1,5 @@
-<img width="1150" height="768" alt="simpleds" src="https://github.com/user-attachments/assets/62a7c914-41b7-48ca-bcc6-85a57cd1fe2f" />
+<img width="1143" height="764" alt="ds4pads" src="https://github.com/user-attachments/assets/fe4b1478-55ad-4979-a222-9b8b0b46ea03" />
+
 
 # Simple DS
 
