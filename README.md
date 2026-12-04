@@ -48,7 +48,24 @@ Open [Releases](../../releases/latest) and download `Simple-DS-Windows&Remotepla
 
 Triangle (△), L1, R1, R3 (right stick click), Share, and all four D-pad directions start unassigned. Click a button on the controller diagram or a row in the mapping list to assign an input.
 
+## Choose a custom mapping shortcut for activate and deactivate, including Mouse 4 or Mouse 5.
 
+F8 is the default mapping shortcut. Open Shortcut settings to choose F1–F5, F8, F11, F12, Mouse 4, or Mouse 5. F10 exits
+
+## Toggle and Hold button function.
+
+Mode	How it works
+Toggle	Press the shortcut to enable mapping. Press it again to disable mapping.
+Hold	Enable mapping first. Hold the shortcut to use your keyboard and mouse directly. Release it to return to controller mapping.
+## Create two-button combos and assign them to a single key or mouse button.
+
+Click + Add combo and choose two controller buttons.
+Click Assign button, then press a keyboard key or select Left click or Right click.
+Hold the assigned input to press both controller buttons together. Release it to release both.
+
+## The controller's touchpad key added.
+
+Click the touchpad in the center of the controller diagram, or select Touchpad click in the mapping list. Choose a key such as I to open your inventory in games that use a touchpad press for that action.
 ## Credits and terms
 
 Developed by **Tevfik**.
