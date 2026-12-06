@@ -66,10 +66,13 @@ Hold the assigned input to press both controller buttons together. Release it to
 ## The controller's touchpad key added.
 
 Click the touchpad in the center of the controller diagram, or select Touchpad click in the mapping list. Choose a key such as I to open your inventory in games that use a touchpad press for that action.
-## Credits and terms
 
-Developed by **Tevfik**.
+## License
 
-Simple DS is distributed as a closed-source Windows application. You may download and use it, and you may share the official release link. Redistributing or selling the application requires permission from Tevfik.
+Copyright © 2026 Tevfik. All rights reserved.
 
-Third-party components are covered by their respective licenses. See `THIRD-PARTY-NOTICES.txt` in the download.
+You may download and use Simple DS and share the official release link.
+Redistribution or sale of Simple DS requires prior permission from Tevfik.
+
+Third-party components retain their own licenses. See THIRD-PARTY-NOTICES.txt
+in the release archive.
